@@ -1,9 +1,9 @@
 Date,Location,Robot,Item,Version,Robot Time On During Day,Robot Time In Motion During Day,Miles Traveled during day,Utilization,Source
-2026-12-01,sierra-gold,8431,146401,,0:24,0:03,0.1,0.125,Sierra Gold.csv
-2026-12-01,sierra-gold,8432,146403,,0:25,0:04,0.1,0.16,Sierra Gold.csv
-2026-12-01,sierra-gold,8433,146402,,0:24,0:02,0.1,0.083333,Sierra Gold.csv
-2026-12-01,sierra-gold,8472,146399,,0:33,0:01,0,0.030303,Sierra Gold.csv
-2026-12-01,sierra-gold,8475,146400,,0:32,0:08,0.4,0.25,Sierra Gold.csv
-2026-12-01,sierra-gold,8631,146407,,0:18,0:07,0.3,0.388889,Sierra Gold.csv
-2026-12-01,sierra-gold,8632,146404,,0:27,0:01,0,0.037037,Sierra Gold.csv
-2026-12-01,sierra-gold,8633,146405,,0:27,0:04,0.2,0.148148,Sierra Gold.csv
+2026-12-01,sierra-gold,8431,146401,,2:24,0:20,0.7,0.138889,Sierra Gold.csv
+2026-12-01,sierra-gold,8432,146403,,2:25,0:16,0.4,0.110345,Sierra Gold.csv
+2026-12-01,sierra-gold,8433,146402,,2:25,0:23,0.8,0.158621,Sierra Gold.csv
+2026-12-01,sierra-gold,8472,146399,,2:33,0:01,0,0.006536,Sierra Gold.csv
+2026-12-01,sierra-gold,8475,146400,,2:32,0:28,1.5,0.184211,Sierra Gold.csv
+2026-12-01,sierra-gold,8631,146407,,2:18,0:25,1.2,0.181159,Sierra Gold.csv
+2026-12-01,sierra-gold,8632,146404,,2:27,0:23,1,0.156463,Sierra Gold.csv
+2026-12-01,sierra-gold,8633,146405,,2:27,0:17,0.7,0.115646,Sierra Gold.csv
