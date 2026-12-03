@@ -3365,3 +3365,7 @@ Item,Date,Location,Robot,Version,Miles,OnHours,MotionHours,Utilization,Source
 146520,2026-12-02,sierra-gold,8480,,6.3,8.5,2.15,0.252941,Sierra Gold.csv
 146523,2026-12-02,sierra-gold,8632,,6,8.516667,2.066667,0.242661,Sierra Gold.csv
 146528,2026-12-02,sierra-gold,8633,,5.5,8.3,1.833333,0.220884,Sierra Gold.csv
+146672,2026-12-03,sierra-gold,8475,,0.3,0.566667,0.133333,0.235294,Sierra Gold.csv
+146673,2026-12-03,sierra-gold,8480,,0,0.566667,0.033333,0.058824,Sierra Gold.csv
+146674,2026-12-03,sierra-gold,8632,,0.3,0.566667,0.116667,0.205882,Sierra Gold.csv
+146675,2026-12-03,sierra-gold,8633,,0.2,0.55,0.116667,0.212121,Sierra Gold.csv
