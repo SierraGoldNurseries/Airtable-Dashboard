@@ -1,15 +1,15 @@
 {
   "ok": true,
   "mode": "github online harvest + strict monthly locking",
-  "last_success": "2026-12-11 06:09:40 UTC",
-  "last_attempt": "2026-12-11 06:09:40 UTC",
+  "last_success": "2026-12-11 08:08:23 UTC",
+  "last_attempt": "2026-12-11 08:08:23 UTC",
   "last_error": null,
   "range_start": "2024-08-12",
   "range_end": "2026-12-10",
   "row_count": 3410,
   "changed": false,
   "download_filename": "Sierra Gold.csv",
-  "download_seconds": 40.92,
+  "download_seconds": 42.35,
   "latest_dates": [
     "2026-11-24",
     "2026-11-25",
